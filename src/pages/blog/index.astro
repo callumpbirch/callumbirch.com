@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort();
+
+const formatDate = (date: Date) =>
+  date.toLocaleDateString('en-GB', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+  });
+---
+
+<BaseLayout title="Blog" description="Articles and book notes by Callum Birch.">
+  <ul class="post-list">
+    {
+      posts.map((post) => (
+        <li>
+          <time class="post-date" datetime={post.data.pubDate.toISOString()}>
+            {formatDate(post.data.pubDate)}
+          </time>
+          <a href={`/${post.id}/`}>{post.data.title}</a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    tags.length > 0 && (
+      <div class="tags" aria-label="Tags">
+        {tags.map((tag) => (
+          <a class="tag" href={`/blog/tag/${tag}/`}>
+            #{tag}
+          </a>
+        ))}
+      </div>
+    )
+  }
+</BaseLayout>
