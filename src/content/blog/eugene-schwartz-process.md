@@ -1,7 +1,7 @@
 ---
 title: "How Eugene Schwartz sold millions of books"
-pubDate: 2025-01-28
-tags: ["articles"]
+pubDate: 2025-01-28T12:18:00+00:00
+tags: []
 ---
 
 Eugene Schwartz sold millions of dollars of books by mail.
@@ -22,12 +22,12 @@ First, Schwartz got a physical copy of the book he was selling.
 
 If you're selling a digital product:
 
-- Transcribe all audio and video
-- Print the transcriptions
-- Print all other written materials
-- Put in a big pile on your desk
+1. Transcribe all audio and video
+2. Print the transcriptions
+3. Print all other written materials
+4. Put in a big pile on your desk
 
-## Step 2: Highlight the claims
+Step 2: Highlight the claims
 
 Next, Schwartz read the book and highlighted the claims with a red pen.
 
@@ -37,7 +37,7 @@ You can do the same with your materials.
 
 In the process, scribble down any ideas on index cards.
 
-## Step 3: Type up the claims
+Step 3: Type up the claims
 
 Schwartz sent the book to a typist and asked them to pop all the claims into a document.
 
@@ -103,13 +103,13 @@ You'll have yourself a sales machine!
 
 ## TL;DR: How to write million dollar ads for digital products
 
-- Print the product
-- Highlight the claims
-- Type the claims
-- Organise the claims
-- Edit the claims
-- Write some headlines
-- Study the product again
-- Edit, edit, edit
+1. Print the product
+2. Highlight the claims
+3. Type the claims
+4. Organise the claims
+5. Edit the claims
+6. Write some headlines
+7. Study the product again
+8. Edit, edit, edit
 
 So there you have it: how Eugene Schwartz - one of the greatest copywriters of all times - wrote successful product ads, and how you can too.

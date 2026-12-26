@@ -1,6 +1,7 @@
 ---
 title: "Life vehicles"
-pubDate: 2024-11-01
+pubDate: 2024-11-01T11:21:00+00:00
+description: "How to move through life as smoothly as Madonna's satin gloves."
 tags: ["articles"]
 ---
 

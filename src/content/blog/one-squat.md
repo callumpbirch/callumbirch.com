@@ -1,7 +1,7 @@
 ---
 title: "Start with one squat"
-pubDate: 2025-01-09
-tags: ["articles"]
+pubDate: 2025-01-09T11:30:00+00:00
+tags: []
 ---
 
 In December 2020, I was out of shape. I'd been eating poorly, exercising sporadically, and sleeping like any other father with a newborn baby.
@@ -34,9 +34,7 @@ By the end of the first week, I thought, this is easy - I'll try doing 2-3 squat
 
 By the end of the year, I was doing 100-125 Hindu squats, 15-20 Hindu pushups, and 60-90 seconds of back bridging — plus the occasional run and cycle — every day.
 
-At this point, I felt like a different person. I had more energy. I was lean, flexible, and fast.
-
-I wouldn't say my health was optimal. But I'd built a good foundation.
+At this point, I felt like a different person. I had more energy. I was lean, flexible, and fast. I wouldn't say my health was optimal. But I'd built a good foundation.
 
 A good foundation for creating even better health, but also for bringing others goals into being, and feeling great doing it.
 
