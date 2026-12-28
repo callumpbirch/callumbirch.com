@@ -20,7 +20,12 @@ const formattedDate = post.data.pubDate.toLocaleDateString('en-GB', {
 });
 ---
 
-<BaseLayout title={post.data.title} description={post.data.description}>
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description}
+  type="article"
+  pubDate={post.data.pubDate}
+>
   <article>
     <h1>{post.data.title}</h1>
     <p class="meta">

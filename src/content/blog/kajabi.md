@@ -22,7 +22,7 @@ According to similarweb, Kajabi.com gets 3.2 million visitors per month.
 
 What’s more, Kajabi recently raised $500 million - and the creator/knowledge economy is expanding rapidly - so traffic is likely to increase.
 
-![793be389-6d6b-496a-ac82-bf488914bf60_2638x1457](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/793be389-6d6b-496a-ac82-bf488914bf60_2638x1457.webp)
+![793be389-6d6b-496a-ac82-bf488914bf60_2638x1457](/images/kajabi/kajabi-01.webp)
 
 So what do 3.2m people do on the Kajabi website?
 
@@ -34,7 +34,7 @@ Some accept a trial offer.
 
 Some pay for a subscription.
 
-![27065bdf-5755-4c5a-bbf3-a8fca02a46fc_1440x1024](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/27065bdf-5755-4c5a-bbf3-a8fca02a46fc_1440x1024.webp)
+![27065bdf-5755-4c5a-bbf3-a8fca02a46fc_1440x1024](/images/kajabi/kajabi-02.webp)
 
 I don’t know how many drop off at each stage.
 
@@ -52,7 +52,7 @@ Revenue:
 
 (3200 customers X $1194 lifetime value)
 
-![4abfd87b-1931-4797-8149-b661da2f1ecc_1440x1024](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/4abfd87b-1931-4797-8149-b661da2f1ecc_1440x1024.webp)
+![4abfd87b-1931-4797-8149-b661da2f1ecc_1440x1024](/images/kajabi/kajabi-03.webp)
 
 But revenue doesn’t tell the whole story.
 
@@ -68,7 +68,7 @@ And any investment aims to maximize the return on investment (ROI).
 
 Marketing investments are no different.
 
-![f657aab5-e035-4589-becc-9f63c1b66696_1440x1024](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/f657aab5-e035-4589-becc-9f63c1b66696_1440x1024.webp)
+![f657aab5-e035-4589-becc-9f63c1b66696_1440x1024](/images/kajabi/kajabi-04.webp)
 
 Here’s why this is relevant:
 
@@ -78,7 +78,7 @@ I also began to sign up for a trial subscription but abandoned the process becau
 
 Therefore, I suspect that thousands of website visitors like me are leaking out of this hole in the funnel, along with the resources invested in attracting them.
 
-![9b5b0b0b-f63d-46f8-8ef8-5f9491b4e2ad_1440x1024](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/9b5b0b0b-f63d-46f8-8ef8-5f9491b4e2ad_1440x1024.webp)
+![9b5b0b0b-f63d-46f8-8ef8-5f9491b4e2ad_1440x1024](/images/kajabi/kajabi-05.webp)
 
 Further, it doesn’t seem like these prospects are being recovered.
 
@@ -104,7 +104,7 @@ If we can get 15% of the trial leads to subscribe, that’s 240 new monthly cust
 
 Hole plugged.
 
-![64208cdd-d181-4f34-8c5d-c99283b9a683_1440x1024](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/64208cdd-d181-4f34-8c5d-c99283b9a683_1440x1024.webp)
+![64208cdd-d181-4f34-8c5d-c99283b9a683_1440x1024](/images/kajabi/kajabi-06.webp)
 
 Here’s what the result would look like financially:
 
@@ -192,7 +192,7 @@ Anyway...
 
 Here’s how the strategy looks.
 
-![188cc5a0-0eea-4689-b17e-193d91315b53_2532x2548](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/188cc5a0-0eea-4689-b17e-193d91315b53_2532x2548.webp)
+![188cc5a0-0eea-4689-b17e-193d91315b53_2532x2548](/images/kajabi/kajabi-07.webp)
 
 At every stage, communicate the offers with email sequences.
 
@@ -226,37 +226,37 @@ I’ve changed the details but I think the story will resonate with a broad base
 
 Here are the emails.
 
-![f930e100-7870-421a-80ed-9e0516689b91_1244x1483](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/f930e100-7870-421a-80ed-9e0516689b91_1244x1483.webp)
+![f930e100-7870-421a-80ed-9e0516689b91_1244x1483](/images/kajabi/kajabi-08.webp)
 
 ### Introduction email
 
-![aff24d41-7603-4070-a5c8-8ad4eb7e1580_1909x1618](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/aff24d41-7603-4070-a5c8-8ad4eb7e1580_1909x1618.webp)
+![aff24d41-7603-4070-a5c8-8ad4eb7e1580_1909x1618](/images/kajabi/kajabi-09.webp)
 
 ### Story email 1
 
-![2d880b65-783c-4748-b040-02a1bfcd446b_1588x1559](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/2d880b65-783c-4748-b040-02a1bfcd446b_1588x1559.webp)
+![2d880b65-783c-4748-b040-02a1bfcd446b_1588x1559](/images/kajabi/kajabi-10.webp)
 
 ### Story email 2
 
-![1dd91adc-a72e-4bf8-8411-5976d756aee9_1597x1580](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/1dd91adc-a72e-4bf8-8411-5976d756aee9_1597x1580.webp)
+![1dd91adc-a72e-4bf8-8411-5976d756aee9_1597x1580](/images/kajabi/kajabi-11.webp)
 
-![34989764-ea9b-414d-aab9-793fb7dda0c5_1593x1638](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/34989764-ea9b-414d-aab9-793fb7dda0c5_1593x1638.webp)
+![34989764-ea9b-414d-aab9-793fb7dda0c5_1593x1638](/images/kajabi/kajabi-12.webp)
 
 ### Story email 3
 
-![dd018551-2061-41c5-a9cc-e09c4ae6397b_1905x1544](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/dd018551-2061-41c5-a9cc-e09c4ae6397b_1905x1544.webp)
+![dd018551-2061-41c5-a9cc-e09c4ae6397b_1905x1544](/images/kajabi/kajabi-13.webp)
 
 ### Story email 4
 
-![82a79130-0917-4628-9f5e-7697ce6b54f1_1912x1478](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/82a79130-0917-4628-9f5e-7697ce6b54f1_1912x1478.webp)
+![82a79130-0917-4628-9f5e-7697ce6b54f1_1912x1478](/images/kajabi/kajabi-14.webp)
 
 ### Story email 5
 
-![ada682f4-ef07-440c-81e4-15d0477e5cd3_1905x1556](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/ada682f4-ef07-440c-81e4-15d0477e5cd3_1905x1556.webp)
+![ada682f4-ef07-440c-81e4-15d0477e5cd3_1905x1556](/images/kajabi/kajabi-15.webp)
 
 ### Story email 6
 
-![e4b0fb7b-61e2-4e07-a8d9-310dc0adbedf_1914x1564](https://bear-images.sfo2.cdn.digitaloceanspaces.com/businesscanvas/e4b0fb7b-61e2-4e07-a8d9-310dc0adbedf_1914x1564.webp)
+![e4b0fb7b-61e2-4e07-a8d9-310dc0adbedf_1914x1564](/images/kajabi/kajabi-16.webp)
 
 ## How to test the strategy
 
