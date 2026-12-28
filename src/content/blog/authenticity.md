@@ -2,12 +2,12 @@
 title: "The Art of Authenticity, by Ramit Sethi and Ron Lieber"
 pubDate: 2024-12-18T13:54:00+00:00
 description: "Notes on the Art of Authenticity, a conversation between Ramit Sethi and Ron Lieber."
-tags: ["booknotes"]
+category: "notes"
 ---
 
 Ramit Sethi interviewed Ron Lieber, personal finance author and New York Times columnist, about building authentic relationships. 
 
-I watched this interview in Ramit’s course, [Instant Network](https://www.iwillteachyoutoberich.com/how-to-build-network/), and it was so valuable that that it took me several hours to get through… because I kept stopping the video to follow their advice and take extensive notes.
+I watched this interview in Ramit’s course, [Instant Network](https://www.iwillteachyoutoberich.com/how-to-build-network/), and it was so valuable that it took me several hours to get through… because I kept stopping the video to follow their advice and take extensive notes.
 
 For example:
 

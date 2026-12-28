@@ -2,7 +2,7 @@
 title: "On Writing Well, by William Zinsser"
 pubDate: 2024-12-10T12:13:00+00:00
 description: "Book notes: On Writing Well by William Zinsser."
-tags: ["booknotes"]
+category: "notes"
 ---
 
 Writing can help you understand who you are and your heritage.

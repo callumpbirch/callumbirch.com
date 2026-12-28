@@ -1,7 +1,8 @@
 ---
 title: "How Eugene Schwartz sold millions of books"
 pubDate: 2025-01-28T12:18:00+00:00
-tags: []
+description: "Eugene Schwartz's eight-step process for researching, organising, and writing direct-response copy."
+category: "essay"
 ---
 
 Eugene Schwartz sold millions of dollars of books by mail.
@@ -27,7 +28,7 @@ If you're selling a digital product:
 3. Print all other written materials
 4. Put in a big pile on your desk
 
-Step 2: Highlight the claims
+## Step 2: Highlight the claims
 
 Next, Schwartz read the book and highlighted the claims with a red pen.
 
@@ -37,7 +38,7 @@ You can do the same with your materials.
 
 In the process, scribble down any ideas on index cards.
 
-Step 3: Type up the claims
+## Step 3: Type up the claims
 
 Schwartz sent the book to a typist and asked them to pop all the claims into a document.
 
@@ -83,7 +84,7 @@ Schwartz aimed to know more about the book than its author.
 
 So his next step was to read the book again and edit the ad for factual accuracy against the book.
 
-This is directly transferrable to selling digital products.
+This is directly transferable to selling digital products.
 
 ## Step 8: Edit the copy
 
@@ -112,4 +113,4 @@ You'll have yourself a sales machine!
 7. Study the product again
 8. Edit, edit, edit
 
-So there you have it: how Eugene Schwartz - one of the greatest copywriters of all times - wrote successful product ads, and how you can too.
+So there you have it: how Eugene Schwartz - one of the greatest copywriters of all time - wrote successful product ads, and how you can too.

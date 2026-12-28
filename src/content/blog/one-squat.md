@@ -1,7 +1,8 @@
 ---
 title: "Start with one squat"
 pubDate: 2025-01-09T11:30:00+00:00
-tags: []
+description: "How a single daily squat broke the cycle of overwhelming goals."
+category: "essay"
 ---
 
 In December 2020, I was out of shape. I'd been eating poorly, exercising sporadically, and sleeping like any other father with a newborn baby.
@@ -36,6 +37,6 @@ By the end of the year, I was doing 100-125 Hindu squats, 15-20 Hindu pushups, a
 
 At this point, I felt like a different person. I had more energy. I was lean, flexible, and fast. I wouldn't say my health was optimal. But I'd built a good foundation.
 
-A good foundation for creating even better health, but also for bringing others goals into being, and feeling great doing it.
+A good foundation for creating even better health, but also for bringing other goals into being, and feeling great doing it.
 
 And… it all started with one squat per day.

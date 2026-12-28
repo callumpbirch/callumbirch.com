@@ -1,12 +1,13 @@
 ---
 title: "How to start writing"
 pubDate: 2025-01-28T19:29:00+00:00
-tags: []
+description: "A simple word-contrast exercise inspired by Paul McCartney and Robert Fritz to help you get started writing."
+category: "essay"
 ---
 
 Alistair Taylor was an assistant to the Beatles’ manager Brian Epstein. One day, while visiting Paul McCartney at his home in London, Taylor asked about songwriting.
 
-''Paul marched me into the dining room, where he had a marvelous old hand-carved harmonium' Taylor recalled in his book, <I>Yesterday</I>.
+''Paul marched me into the dining room, where he had a marvelous old hand-carved harmonium' Taylor recalled in his book, *Yesterday*.
 
 'Come and sit at the other end of the harmonium. You hit any note you like on the keyboard. Just hit it, and I’ll do the same. Now, whenever I shout out a word, you shout the opposite, and I’ll make up a tune. You watch, it’ll make music.'
 
@@ -26,7 +27,7 @@ Alistair Taylor was an assistant to the Beatles’ manager Brian Epstein. One da
 
 'Goodbye.''
 
-In 1998, McCartney told author Barry Miles in the book <I>Many Years from Now</I>, ''Hello, Goodbye’ was one of my songs. There are Geminian influences here I think: the twins. It’s such a deep theme in the universe, duality—man, woman, black, white, ebony, ivory, high, low, right, wrong, up, down, hello, goodbye—<I>that it was a very easy song to write</I>.'
+In 1998, McCartney told author Barry Miles in the book *Many Years from Now*, ''Hello, Goodbye’ was one of my songs. There are Geminian influences here I think: the twins. It’s such a deep theme in the universe, duality—man, woman, black, white, ebony, ivory, high, low, right, wrong, up, down, hello, goodbye—*that it was a very easy song to write*.'
 
 Similarly, in his creating workshops, [Robert Fritz](https://www.robertfritz.com/wp/) teaches students to start writing by noting down a list of random words.
 
@@ -73,7 +74,7 @@ But that's ok.
 
 I'm sharing this exercise for one reason only:
 
-To help you <I>start</I> writing.
+To help you *start* writing.
 
 Write one word.
 

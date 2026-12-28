@@ -21,13 +21,27 @@ const canonicalURL = new URL(pathname, Astro.site ?? Astro.url);
 
 const navItems = [
   { href: '/', label: 'Home' },
-  { href: '/now/', label: 'Now' },
+  { href: '/work/', label: 'Work' },
   { href: '/blog/', label: 'Blog' },
+  { href: '/now/', label: 'Now' },
   { href: '/contact/', label: 'Contact' },
 ];
 
+const workPaths = new Set([
+  '/work/',
+  '/clinic-systems/',
+  '/theatre-utilisation/',
+  '/explaining-industrial-ai/',
+]);
+
+const nonBlogPaths = new Set(['/', '/now/', '/contact/', '/404/', ...workPaths]);
+
 const isCurrent = (href: string) => {
   if (href === '/') return pathname === '/';
+  if (href === '/work/') return workPaths.has(pathname);
+  if (href === '/blog/') {
+    return pathname.startsWith('/blog/') || !nonBlogPaths.has(pathname);
+  }
   return pathname.startsWith(href);
 };
 ---

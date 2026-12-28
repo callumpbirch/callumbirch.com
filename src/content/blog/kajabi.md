@@ -1,8 +1,28 @@
 ---
 title: "How I found a $3.4 million per year opportunity for Kajabi"
 pubDate: 2022-09-14T11:02:00+00:00
-tags: []
+description: "An unsolicited 2022 marketing teardown and email-sequence exercise for Kajabi (with an editor's note correcting the original arithmetic)."
+category: "essay"
 ---
+
+<div class="note-box">
+  <p>
+    <strong>Editor’s note (December 2026):</strong> I created this in 2022 as
+    an unsolicited demonstration project. I wanted to practise spotting a
+    conversion problem, designing an email strategy, and building the copy and
+    visuals from scratch without waiting for permission. It was not a client
+    engagement or a realised result.
+  </p>
+  <p>
+    Looking back, there are two clear errors in the numbers below, which I’ve
+    left intact in the original text for transparency. First, 0.5% of 32,000 is
+    160, not 1,600. Second, multiplying new monthly customers by six-month
+    lifetime value ($1,194) estimates six-month cohort value rather than monthly
+    recurring revenue (MRR). On the original assumptions, 160 trials and 24 new
+    customers per month would represent $4,776 in new MRR per monthly cohort
+    (or $28,656 in six-month cohort value), not $286,560 MRR.
+  </p>
+</div>
 
 I’ve identified an opportunity for Kajabi to produce an estimated \$286,560 monthly recurring revenue (MRR) or $3.4 million per year.
 
@@ -48,7 +68,7 @@ So I’ll make some hypotheses:
 
 Revenue:
 
-<b>$3.8 million MRR</b>.
+**$3.8 million MRR**.
 
 (3200 customers X $1194 lifetime value)
 
@@ -110,9 +130,9 @@ Here’s what the result would look like financially:
 
 240 subscriptions X $1194 LTV =
 
-<b>$286,560 MRR</b>, or…
+**$286,560 MRR**, or…
 
-<b>$3.4 million ARR</b>.
+**$3.4 million ARR**.
 
 Ok, that’s the opportunity for recurring revenue.
 
@@ -142,7 +162,7 @@ But I do know:
 
 It’s shockingly simple:
 
-<b>Maintain frequent communication</b>...
+**Maintain frequent communication**...
 
 With everyone who opts in.
 
@@ -160,11 +180,11 @@ So sending top-notch email sequences is a massive opportunity for Kajabi to demo
 
 ## The strategy
 
-Even random but <I>consistent</i> emails would result in more trial conversions.
+Even random but *consistent* emails would result in more trial conversions.
 
 But a strategic approach will yield better returns.
 
-<b>First, an assumption</b>:
+**First, an assumption**:
 
 Some of the unconverted leads would happily accept the standard trial offer.
 
@@ -172,7 +192,7 @@ It’s a big ask for someone to commit to automatic billing on their first visit
 
 But if they receive follow-up communication that cuts through the noise - and keeps the decision top of mind - the “hottest” leads will accept the trial proposition.
 
-<b>Second, the plan</b>:
+**Second, the plan**:
 
 I propose a daily email sequence that welcomes prospects and demonstrates the value of Kajabi without overt or aggressive selling.
 
@@ -182,9 +202,9 @@ Next, repeat this cycle of long relationship-building sequences - followed by sh
 
 For example:
 
-- <b>Downsell 1</b>: a 14-day trial with manual billing
-- <b>Downsell 2</b>: a 30-day trial with automatic billing
-- <b>Downsell 3</b>: a 45-day trial + free plan upgrade for 6m if they subscribe
+- **Downsell 1**: a 14-day trial with manual billing
+- **Downsell 2**: a 30-day trial with automatic billing
+- **Downsell 3**: a 45-day trial + free plan upgrade for 6m if they subscribe
 
 Depending on how much you can afford to invest in acquiring customers on the front end in exchange for long-term back-end profit, you could be more or less aggressive with the offers.
 
@@ -200,11 +220,11 @@ Send emails to offer the standard trial.
 
 For those who don’t say “yes”…
 
-<I>Send emails to offer Downsell 1</I>.
+*Send emails to offer Downsell 1*.
 
 For those who don’t say “yes”…
 
-<I>Send emails to offer Downsell 2</I>.
+*Send emails to offer Downsell 2*.
 
 And so on.
 
@@ -262,13 +282,13 @@ Here are the emails.
 
 I would test the emails above with a segment of unconverted leads.
 
-<b>Then measure the response</b>.
+**Then measure the response**.
 
 Here’s how.
 
 ### Quantitatively
 
-- How many trails?
+- How many trials?
 - How many subscriptions?
 - What is the average transaction value of subscriptions?
 - How long do they maintain the subscription on average?

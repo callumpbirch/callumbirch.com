@@ -6,7 +6,8 @@ const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort();
+const essays = posts.filter((post) => post.data.category === 'essay');
+const notes = posts.filter((post) => post.data.category === 'notes');
 
 const formatDate = (date: Date) =>
   date.toLocaleDateString('en-GB', {
@@ -16,10 +17,13 @@ const formatDate = (date: Date) =>
   });
 ---
 
-<BaseLayout title="Blog" description="Articles and book notes by Callum Birch.">
+<BaseLayout title="Blog" description="Essays, articles, and reading notes by Callum Birch.">
+  <h1>Blog</h1>
+
+  <h2>Essays &amp; articles</h2>
   <ul class="post-list">
     {
-      posts.map((post) => (
+      essays.map((post) => (
         <li>
           <time class="post-date" datetime={post.data.pubDate.toISOString()}>
             {formatDate(post.data.pubDate)}
@@ -31,14 +35,20 @@ const formatDate = (date: Date) =>
   </ul>
 
   {
-    tags.length > 0 && (
-      <div class="tags" aria-label="Tags">
-        {tags.map((tag) => (
-          <a class="tag" href={`/blog/tag/${tag}/`}>
-            #{tag}
-          </a>
-        ))}
-      </div>
+    notes.length > 0 && (
+      <>
+        <h2>Reading notes</h2>
+        <ul class="post-list">
+          {notes.map((post) => (
+            <li>
+              <time class="post-date" datetime={post.data.pubDate.toISOString()}>
+                {formatDate(post.data.pubDate)}
+              </time>
+              <a href={`/${post.id}/`}>{post.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </>
     )
   }
 </BaseLayout>

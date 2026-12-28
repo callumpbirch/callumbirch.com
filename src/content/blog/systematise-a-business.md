@@ -1,10 +1,11 @@
 ---
 title: "How to systematise any business"
 pubDate: 2025-01-28T13:01:00+00:00
-tags: []
+description: "An independent demonstration of turning a published content strategy into clear working procedures."
+category: "essay"
 ---
 
-One of the biggest risks of buying a business is <I>owner dependence</I>.
+One of the biggest risks of buying a business is *owner dependence*.
 
 In other words, there's a risk that the new team won't know how to produce the results that made the business valuable in the first place. 
 
@@ -14,7 +15,7 @@ With that in mind, a few years ago, I documented everything that gets done in th
 
 And in this article I'll show you how I systematised a critical business process [for a company I admire](https://youtu.be/nLEgJfYhTcE).
 
-Here's are the nuts-and-bolts of how I systematised Ship 30 for 30's content strategy and how you can do the same for any of your business processes.
+Here are the nuts-and-bolts of how I systematised Ship 30 for 30's content strategy and how you can do the same for any of your business processes.
 
 ## Step 1: Extract the raw material
 
@@ -72,7 +73,7 @@ I currently use [plain text files](https://sive.rs/plaintext), organised into fo
 
 2. To assign tasks
 
-Next, choose a task management tool. This will tell everyone in your business <I>who does what, by when</I>. There are plenty of options. Todoist, Trello, Asana. If you're not sure where to start and/or you're on a budget, use Asana. It's free, easy to use, and scalable.
+Next, choose a task management tool. This will tell everyone in your business *who does what, by when*. There are plenty of options. Todoist, Trello, Asana. If you're not sure where to start and/or you're on a budget, use Asana. It's free, easy to use, and scalable.
 
 But here's a warning: don't use a single piece of software for systems and project management.
 
@@ -84,7 +85,7 @@ Systems software is for viewing reference materials.
 
 Day-to-day, your team don't need to see the details of how and why to do something. They just need enough information to get the job done well - with a short checklist at most - in task management software. 
 
-So it's best to keep the two separate, but provide a link to the full system, so they always have the <I>option</I> to view it without being overwhelmed by it when they're in action mode.
+So it's best to keep the two separate, but provide a link to the full system, so they always have the *option* to view it without being overwhelmed by it when they're in action mode.
 
 It may not seem like it on the surface, but it’s much easier to actually implement the systems (and convince your employees to) when you separate the detailed systems and keep day-to-day project management super simple.
 

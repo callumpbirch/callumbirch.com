@@ -34,16 +34,8 @@ const formattedDate = post.data.pubDate.toLocaleDateString('en-GB', {
 
     <Content />
 
-    {
-      post.data.tags.length > 0 && (
-        <div class="tags" aria-label="Post tags">
-          {post.data.tags.map((tag) => (
-            <a class="tag" href={`/blog/tag/${tag}/`}>
-              #{tag}
-            </a>
-          ))}
-        </div>
-      )
-    }
+    <p class="back-link">
+      <a href="/blog/">← Back to blog</a>
+    </p>
   </article>
 </BaseLayout>
