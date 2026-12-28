@@ -20,7 +20,6 @@
   },
   "homepage": "https://github.com/callumpbirch/callumbirch.com#readme",
   "dependencies": {
-    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.3"
   }
